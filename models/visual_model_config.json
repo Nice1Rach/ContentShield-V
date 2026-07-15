@@ -1,0 +1,5 @@
+{
+  "selected_visual_model": "CLIP",
+  "alternative": "VideoMAE",
+  "clip_checkpoint": "ViT-B-32/openai"
+}

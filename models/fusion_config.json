@@ -1,0 +1,16 @@
+{
+  "fixed_weights": {
+    "ml": 0.2,
+    "dl": 0.25,
+    "transformer": 0.3,
+    "visual": 0.25
+  },
+  "threshold": 0.5,
+  "learned_fusion_features": [
+    "ml_score",
+    "dl_score",
+    "transformer_score",
+    "visual_score"
+  ],
+  "prediction_file": "/content/drive/MyDrive/PBT205_Heke_Rachel_Brief3/PBT205HekeRachelBrief3/outputs/results/tikharm_multimodal_predictions.csv"
+}

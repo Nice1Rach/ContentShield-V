@@ -1,0 +1,7 @@
+Field,Value
+Prediction,Harmful
+Risk Level,Medium Risk
+Final Harmful Score,72.9%
+Fusion Method,Learned Fusion
+Model Agreement,4/4 models voted harmful
+Explanation,Visual analysis detected potentially unsafe or sensitive imagery within sampled video frames. 4 out of 4 model families independently supported the final decision.
